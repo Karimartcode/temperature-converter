@@ -8,3 +8,7 @@ def fahrenheit_to_celsius(f):
 
 def celsius_to_kelvin(c):
     return c + 273.15
+
+
+def kelvin_to_celsius(k):
+    return k - 273.15
