@@ -20,3 +20,13 @@ def fahrenheit_to_kelvin(f):
 
 def kelvin_to_fahrenheit(k):
     return celsius_to_fahrenheit(kelvin_to_celsius(k))
+
+
+CONVERSIONS = {
+    ("C", "F"): celsius_to_fahrenheit,
+    ("F", "C"): fahrenheit_to_celsius,
+    ("C", "K"): celsius_to_kelvin,
+    ("K", "C"): kelvin_to_celsius,
+    ("F", "K"): fahrenheit_to_kelvin,
+    ("K", "F"): kelvin_to_fahrenheit,
+}
